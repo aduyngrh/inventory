@@ -1,0 +1,87 @@
+.inventory { max-width: 1200px; color: #2b2740; }
+.inventory nav { margin-bottom: 20px; }
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 20px; }
+.toolbar h1 { margin: 0 auto 0 0; }
+.action { background: var(--primary); color: white; text-decoration: none; padding: 10px 16px; border-radius: 6px; }
+.inventory button { width: auto; }
+.inventory select, .search input { padding: 11px; border: 1px solid #aaa1b3; border-radius: 6px; font: inherit; color: inherit; background: white; }
+.inventory select { width: 100%; }
+.search input { flex: 1 1 160px; min-width: 0; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 12px; text-align: left; border-bottom: 1px solid #e5dfed; }
+th { background: #f7f3ff; }
+.pagination { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; }
+.page-info { color: #6b6480; font-size: .82rem; font-weight: 600; margin-inline-end: auto; }
+.page-numbers { display: flex; align-items: center; gap: 4px; }
+.page-number { display: inline-flex; align-items: center; justify-content: center; min-width: 36px; height: 36px; padding: 0 8px; border: 1px solid #dfd0f4; border-radius: 8px; background: #fff; color: #6032ae; font-size: .85rem; font-weight: 650; text-decoration: none; transition: background .15s ease, border-color .15s ease; }
+.page-number:hover { background: #f1e8fb; border-color: #cbbbdc; }
+.page-current { background: #6032ae; border-color: #6032ae; color: #fff; cursor: default; }
+
+.inventory-heading { justify-content: space-between; padding: clamp(16px, 3vw, 28px); background: linear-gradient(115deg, #f2e8ff, #faf7ff); border: 1px solid #e9dcfb; border-radius: 16px; }
+.inventory-heading h1 { font-size: clamp(1.55rem, 3vw, 2rem); margin: 4px 0; font-weight: 750; letter-spacing: -.02em; color: #221c38; }
+.inventory-heading p { color: #6b6480; font-size: .9rem; line-height: 1.5; }
+.inventory-eyebrow { color: #6532aa; font-size: .72rem; font-weight: 750; letter-spacing: .09em; text-transform: uppercase; }
+.inventory .search { margin-bottom: 24px; padding: clamp(14px, 3vw, 22px); background: #fcfaff; border: 1px solid #e9dcfb; border-radius: 14px; }
+.search > label { font-weight: 700; }
+.search > p { margin: 4px 0 14px; font-size: .85rem; color: #6b6480; }
+.search-controls { display: flex; flex-wrap: wrap; gap: 8px; }
+.search-field { position: relative; flex: 1 1 220px; min-width: 0; }
+.search-field input { width: 100%; padding-inline-start: 40px; border-color: #cbbbdc; }
+.search-field svg { position: absolute; inset-inline-start: 12px; top: 50%; transform: translateY(-50%); width: 18px; height: 18px; stroke: #6532aa; stroke-width: 2; fill: none; pointer-events: none; }
+.inventory :is(a, input, button):focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+.inventory-outline { display: inline-flex; align-items: center; justify-content: center; padding: 7px 12px; border: 1px solid #dfd0f4; border-radius: 8px; background: #fff; color: #6032ae; text-decoration: none; font-weight: 650; }
+.inventory-outline:hover { background: #f1e8fb; }
+.inventory-list-heading { display: flex; align-items: baseline; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; margin-bottom: 12px; }
+.inventory-list-heading h2 { margin: 0; font-size: 1.05rem; font-weight: 700; letter-spacing: -.01em; color: #221c38; }
+.inventory-list-heading span { color: #6b6480; font-size: .82rem; }
+.inventory .table-wrap { border: 1px solid #e9dcfb; border-radius: 14px; }
+.inventory th { color: #593686; white-space: nowrap; font-size: .78rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.inventory-item-name { font-weight: 650; color: #2b2740; }
+.inventory-tag { display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px; border-radius: 7px; font-size: .8rem; font-weight: 650; overflow-wrap: anywhere; }
+.sku-tag { background: #efe6ff; color: #59328b; }
+.category-tag { background: #f2eff7; color: #514461; }
+.inventory .inventory-category-heading th { padding: 0; background: transparent; border-top: 2px solid #b8a5d6; box-shadow: 0 1px 0 #e9dcfb; text-align: left; font-size: 1rem; font-weight: 700; }
+.inventory-category-heading small { margin-inline-start: 10px; font-size: .78rem; font-weight: 500; color: #6b6480; }
+.stock-tag { background: #edf4f8; color: #314f65; font-variant-numeric: tabular-nums; }
+.stock-low { background: #fff1da; color: #783f09; }
+.inventory .inventory-empty { text-align: center; padding: 30px 14px; }
+.inventory-empty strong { display: block; font-size: .95rem; font-weight: 650; color: #3b3552; }
+.inventory-empty span { display: block; color: #6b6480; font-weight: 400; margin-top: 5px; }
+.inventory-searching { opacity: .6; transition: opacity .2s; }
+.inventory td { color: #4a4560; font-size: .9rem; }
+.inventory-toast { position: fixed; z-index: 10; inset-block-start: 16px; inset-inline-end: 16px; display: flex; align-items: center; gap: 12px; max-width: calc(100% - 32px); padding: 10px 12px; border: 1px solid #b9e0cb; border-radius: 12px; color: #246449; background: #edf9f2; box-shadow: 0 8px 24px #173f3026; font-weight: 650; }
+.inventory-toast button { padding: 4px 8px; background: transparent; color: inherit; }
+.inventory-toast button:hover { background: #d9f0e3; }
+.inventory .inventory-icon { width: 40px; height: 40px; padding: 0; }
+.inventory-icon svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.inventory-delete { color: #9b3042; border-color: #efcfd3; }
+.inventory-delete:hover { background: #fbe0e4; }
+.item-dialog-delete { width: min(340px, calc(100% - 24px)); }
+.item-dialog-delete .delete-dialog-body { position: relative; padding: 20px 18px 18px; text-align: center; }
+.delete-dialog-icon { display: inline-grid; place-items: center; width: 48px; height: 48px; margin-bottom: 10px; border-radius: 50%; background: #fdeef0; color: #b3261e; }
+.delete-dialog-icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.item-dialog-delete h2 { margin: 0 0 4px; font-size: 1.05rem; font-weight: 750; letter-spacing: -.01em; color: #221c38; }
+.delete-dialog-name { margin: 0; font-size: .88rem; font-weight: 650; color: #3b3552; overflow-wrap: anywhere; }
+.delete-dialog-sku { margin: 2px 0 8px; font-size: .75rem; color: #6b6480; }
+.delete-dialog-warning { margin: 0 0 14px; font-size: .8rem; color: #6b6480; line-height: 1.5; }
+.item-dialog-delete .item-delete-form { padding: 0; }
+.item-dialog-delete .item-form-actions { justify-content: center; gap: 8px; margin-top: 0; }
+.item-delete-confirm { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; font-size: .85rem; }
+.item-delete-confirm svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.delete-dialog-close { position: absolute; top: 8px; inset-inline-end: 8px; width: 28px; height: 28px; min-height: 28px; padding: 0; border-radius: 6px; font-size: 1rem; line-height: 1; background: transparent; }
+.delete-dialog-close:hover { background: #f1e8fb; }
+.item-dialog { width: min(620px, calc(100% - 24px)); max-height: calc(100% - 24px); padding: 0; border: 1px solid #e9dcfb; border-radius: 18px; color: inherit; box-shadow: 0 24px 80px #21183355; }
+.item-dialog::backdrop { background: #21183399; backdrop-filter: blur(3px); }
+.item-dialog-header { display: flex; justify-content: space-between; align-items: start; gap: 12px; padding: 22px; background: linear-gradient(115deg, #efe2ff, #faf7ff); }
+.item-dialog-header h2 { margin: 4px 0; }
+.item-dialog .item-form { padding: 22px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.item-dialog .item-form .field { margin: 0; }
+.item-dialog .errors { margin: 16px 22px 0; padding: 12px 12px 12px 32px; border-radius: 8px; background: #fff1f3; }
+.item-form-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: end; grid-column: 1 / -1; }
+.inventory .item-cancel { background: #f1e8fb; color: #543080; }
+.inventory .item-cancel:hover { background: #e7d7fa; }
+@media (max-width: 520px) {
+    .item-dialog .item-form { grid-template-columns: minmax(0, 1fr); }
+}
+

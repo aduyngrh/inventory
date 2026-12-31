@@ -1,7 +1,6 @@
 @php
     $register = $page === 'register';
-    $dashboard = $page === 'dashboard';
-    $title = $dashboard ? 'Dashboard' : ($register ? 'Daftar' : 'Masuk');
+    $title = $register ? 'Daftar' : 'Masuk';
 @endphp
 <!DOCTYPE html>
 <html lang="id">
@@ -19,14 +18,7 @@
     </div>
     <main class="card">
         <div class="brand"><span aria-hidden="true">◈</span> Inventory</div>
-        @if ($dashboard)
-            <h1>Dashboard</h1>
-            <p>Selamat datang, {{ auth()->user()->name }}.</p>
-            <form method="POST" action="{{ route('logout') }}">
-                @csrf
-                <button type="submit">Keluar</button>
-            </form>
-        @else
+        <div>
             <h1>{{ $register ? 'Buat akun baru' : 'Selamat datang!' }}</h1>
             <p>{{ $register ? 'Daftar untuk mulai menggunakan Inventory.' : 'Masuk untuk mengelola inventaris Anda.' }}</p>
             @if ($errors->any())
@@ -60,7 +52,7 @@
                 <button type="submit">{{ $title }}</button>
             </form>
             <p class="switch">{{ $register ? 'Sudah punya akun?' : 'Belum punya akun?' }} <a href="{{ route($register ? 'login' : 'register') }}">{{ $register ? 'Masuk' : 'Daftar' }}</a></p>
-        @endif
+        </div>
     </main>
 </body>
 </html>
